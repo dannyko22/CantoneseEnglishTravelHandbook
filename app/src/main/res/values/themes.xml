@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.CantoneseSpeak" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <style name="Theme.CantoneseSpeak.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/colorPrimary</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="postSplashScreenTheme">@style/Theme.CantoneseSpeak</item>
+    </style>
+</resources>
