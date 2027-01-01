@@ -22,8 +22,8 @@ android {
         applicationId = "com.cantoneseenglishtravelhandbook"
         minSdk = 24
         targetSdk = 36
-        versionCode = 16
-        versionName = "16.0"
+        versionCode = 17
+        versionName = "17.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -58,8 +58,8 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
             )
-            resValue("string", "banner_ad_unit_id", "ca-app-pub-6778581968244410/6800368885")
-            resValue("string", "admob_interstitial_id", "ca-app-pub-6778581968244410/7457986883")
+            resValue("string", "banner_ad_unit_id", "ca-app-pub-6778581968244410/5038815358")
+            resValue("string", "admob_interstitial_id", "ca-app-pub-6778581968244410/5734406191")
             if (keystorePropertiesFile.exists()) {
                 signingConfig = signingConfigs.getByName("release")
             }
